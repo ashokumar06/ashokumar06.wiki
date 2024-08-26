@@ -16,9 +16,11 @@ Welcome to my personal repository! Here, you'll find a collection of projects, e
 🎯 Vision and Goals
 
 This repository serves as a platform for innovation, collaboration, and growth. My goal is to contribute to the community by sharing projects that inspire, educate, and challenge others to push the boundaries of what's possible. I believe in the power of open-source and the incredible things we can achieve together.
+
+
 🌐 Connect with Me
 
-    GitHub: [Ashok-Prajapati2](https://github.com/Ashok-Prajapati2)
+    GitHub [Ashok-Prajapati2](https://github.com/Ashok-Prajapati2)
 
     LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/-ashok-kumar/)
 
