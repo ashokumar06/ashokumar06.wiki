@@ -4,11 +4,11 @@
 
 Welcome to my personal repository! Here, you'll find a collection of projects, experiments, and ideas that showcase my journey in the world of coding and development. Whether it's building innovative applications, exploring new technologies, or contributing to open-source, this repository reflects my passion for continuous learning and growth.
 📂 Projects
-1. [Project Name](https://github.com/Ashok-Prajapati2)
+1. [MY REPO](https://github.com/Ashok-Prajapati2)
 
-    Description: A brief overview of what the project is about and its purpose.
-    Technologies Used: List of technologies, tools, and frameworks used.
-    Key Features: Highlight some of the main features of the project.
+    Description: .......
+    Technologies Used: .......
+    Key Features: .........
     Demo: [Link to live demo](https://github.com/Ashok-Prajapati2/Ashok-Prajapati2/)
     Code: [Link to project repository](https://github.com/Ashok-Prajapati2/Ashok-Prajapati2/)
 
