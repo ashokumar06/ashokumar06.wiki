@@ -19,9 +19,13 @@ This repository serves as a platform for innovation, collaboration, and growth. 
 🌐 Connect with Me
 
     GitHub: [Ashok-Prajapati2](https://github.com/Ashok-Prajapati2)
+
     LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/-ashok-kumar/)
+
     Twitter: [Your Twitter Profile](https://x.com/ashok0p )
+
     Portfolio: [Your Portfolio Website](https://github.com/Ashok-Prajapati2)
 
 ⭐ Supporting the Projects
+
     [![Sponser Me](https://img.shields.io/badge/sponsor-30363D?style=for-the-badge&logo=GitHub-Sponsors&logoColor=#black)](https://github.com/sponsors/Ashok-Prajapati2)
